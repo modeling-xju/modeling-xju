@@ -1,6 +1,6 @@
 # modeling-xju · GitHub Profile README 使用指南
 
-这是为 **modeling-xju/modeling-xju** 定制的一套像素×二次元风格 GitHub 个人主页，基于 `PIXEL DREAMSCAPE` 视觉方案。所有内容已按你的账号与现有仓库填好；下面说明如何上线、修改与个性化。
+这是为 **modeling-xju/modeling-xju** 定制的一套像素×二次元风格 GitHub 个人主页，基于 `PIXEL DREAMSCAPE` 视觉方案。所有内容已按你的账号与现有仓库填好；下面说明如何修改与个性化。
 
 ## 目录结构
 
@@ -18,20 +18,22 @@ modeling-xju/
 
 预览文件、生成脚本放在仓库外的 `../modeling-xju-build/`，不需要上传。
 
-## 一、上线（3 步）
+## 一、上线状态与后续更新
 
-仓库已经初始化好，本地也已提交；只差推送到 GitHub：
+已推送到 GitHub（初始提交 `e38efa9`），主页已上线：https://github.com/modeling-xju
+
+以后每次修改后，在 `modeling-xju/` 目录执行：
 
 ```powershell
-cd modeling-xju
-git remote -v          # 应为 https://github.com/modeling-xju/modeling-xju.git
-git push -u origin main
+git add .
+git commit -m "更新主页"
+git push
 ```
 
-首次推送如果提示认证失败，先运行 `gh auth login`（选 GitHub.com → HTTPS → 浏览器登录），或配置 GitHub Personal Access Token / Git Credential Manager 后再推。
+如果换了电脑或认证失效，先运行 `gh auth login`（选 GitHub.com → HTTPS → 浏览器登录），或配置 GitHub Personal Access Token / Git Credential Manager 后再推。
 
-> 要求：仓库 **public**，且仓库名与用户名同为 `modeling-xju`（你的仓库已满足），推送后访问 https://github.com/modeling-xju 即可看到主页。
-> 如果不想公开 `SETUP.md`，推送前 `git rm --cached SETUP.md` 并从目录删除即可，README 不依赖它。
+> 要求：仓库 **public**，且仓库名与用户名同为 `modeling-xju`（你的仓库已满足）。
+> `SETUP.md` 目前也公开在仓库里；如果不想公开，可从仓库移除：`git rm SETUP.md` 后提交推送（README 不依赖它）。
 
 ## 二、个性化速查
 
