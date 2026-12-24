@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="120" viewBox="0 0 1000 120" role="img" aria-label="Thanks for visiting">
+  <defs>
+    <linearGradient id="footSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#070B1A"/>
+      <stop offset="1" stop-color="#151233"/>
+    </linearGradient>
+    <clipPath id="footFrame"><rect width="1000" height="120" rx="8"/></clipPath>
+    <style>
+      .star { animation: twinkle 3.2s ease-in-out infinite; }
+      @keyframes twinkle { 0%,100% { opacity: 1; } 50% { opacity: 0.18; } }
+      .heart { animation: heartFloat 2.8s ease-in-out infinite; }
+      @keyframes heartFloat { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-7px); } }
+      .bar { animation: wave 2.8s ease-in-out infinite; }
+      @keyframes wave { 0%,100% { transform: scaleY(0.55); } 50% { transform: scaleY(1); } }
+    </style>
+  </defs>
+  <g clip-path="url(#footFrame)">
+    <rect width="1000" height="120" fill="url(#footSky)"/>
+    <rect x="242" y="65" width="3" height="3" fill="#FFFFFF" fill-opacity="0.67" class="star" style="animation-duration:4.16s;animation-delay:4.16s"/>
+<rect x="48" y="65" width="4" height="4" fill="#FF7BC5" fill-opacity="0.88" class="star" style="animation-duration:4.06s;animation-delay:3.01s"/>
+<rect x="131" y="22" width="4" height="4" fill="#FFFFFF" fill-opacity="0.79" class="star" style="animation-duration:5.22s;animation-delay:0.52s"/>
+<rect x="963" y="8" width="4" height="4" fill="#FF7BC5" fill-opacity="0.41" class="star" style="animation-duration:3.35s;animation-delay:2.92s"/>
+<rect x="690" y="34" width="2" height="2" fill="#5DE4FF" fill-opacity="0.6" class="star" style="animation-duration:2.63s;animation-delay:4.06s"/>
+<rect x="830" y="12" width="2" height="2" fill="#FF7BC5" fill-opacity="0.68" class="star" style="animation-duration:2.7s;animation-delay:2.63s"/>
+<rect x="685" y="43" width="4" height="4" fill="#FFFFFF" fill-opacity="0.36" class="star" style="animation-duration:2.52s;animation-delay:2.25s"/>
+<rect x="270" y="35" width="4" height="4" fill="#FF7BC5" fill-opacity="0.84" class="star" style="animation-duration:3.5s;animation-delay:1.88s"/>
+<rect x="499" y="103" width="2" height="2" fill="#5DE4FF" fill-opacity="0.54" class="star" style="animation-duration:3.54s;animation-delay:2.8s"/>
+<rect x="200" y="20" width="2" height="2" fill="#FFFFFF" fill-opacity="0.35" class="star" style="animation-duration:4.09s;animation-delay:2.91s"/>
+<rect x="490" y="83" width="4" height="4" fill="#FFFFFF" fill-opacity="0.42" class="star" style="animation-duration:5.01s;animation-delay:0.84s"/>
+<rect x="933" y="90" width="3" height="3" fill="#FFFFFF" fill-opacity="0.84" class="star" style="animation-duration:2.62s;animation-delay:3.31s"/>
+<rect x="611" y="94" width="4" height="4" fill="#FFD166" fill-opacity="0.71" class="star" style="animation-duration:4.07s;animation-delay:3.38s"/>
+<rect x="61" y="86" width="2" height="2" fill="#FFFFFF" fill-opacity="0.91" class="star" style="animation-duration:3.17s;animation-delay:2.91s"/>
+<rect x="721" y="63" width="2" height="2" fill="#FFD166" fill-opacity="0.76" class="star" style="animation-duration:3.18s;animation-delay:3.31s"/>
+<rect x="935" y="58" width="2" height="2" fill="#FFFFFF" fill-opacity="0.64" class="star" style="animation-duration:3.86s;animation-delay:2.58s"/>
+<rect x="149" y="49" width="2" height="2" fill="#FFFFFF" fill-opacity="0.89" class="star" style="animation-duration:3.11s;animation-delay:2.13s"/>
+<rect x="96" y="67" width="2" height="2" fill="#FFFFFF" fill-opacity="0.71" class="star" style="animation-duration:2.53s;animation-delay:4.64s"/>
+<rect x="214" y="86" width="2" height="2" fill="#FFD166" fill-opacity="0.63" class="star" style="animation-duration:5.15s;animation-delay:3.01s"/>
+<rect x="767" y="56" width="2" height="2" fill="#FFFFFF" fill-opacity="0.88" class="star" style="animation-duration:2.88s;animation-delay:1.74s"/>
+<rect x="808" y="42" width="4" height="4" fill="#FFFFFF" fill-opacity="0.63" class="star" style="animation-duration:5.0s;animation-delay:3.27s"/>
+<rect x="73" y="50" width="2" height="2" fill="#FFD166" fill-opacity="0.37" class="star" style="animation-duration:3.14s;animation-delay:4.36s"/>
+<rect x="637" y="16" width="2" height="2" fill="#FF7BC5" fill-opacity="0.91" class="star" style="animation-duration:2.81s;animation-delay:2.82s"/>
+<rect x="324" y="32" width="2" height="2" fill="#FFFFFF" fill-opacity="0.83" class="star" style="animation-duration:2.4s;animation-delay:3.49s"/>
+<rect x="945" y="34" width="3" height="3" fill="#FFFFFF" fill-opacity="0.79" class="star" style="animation-duration:4.82s;animation-delay:2.91s"/>
+<rect x="286" y="56" width="4" height="4" fill="#FFFFFF" fill-opacity="0.48" class="star" style="animation-duration:3.82s;animation-delay:1.46s"/>
+<rect x="30" y="9" width="2" height="2" fill="#FFD166" fill-opacity="0.59" class="star" style="animation-duration:4.01s;animation-delay:0.81s"/>
+<rect x="412" y="16" width="3" height="3" fill="#FFFFFF" fill-opacity="0.47" class="star" style="animation-duration:3.39s;animation-delay:3.74s"/>
+<rect x="800" y="76" width="4" height="4" fill="#FFFFFF" fill-opacity="0.72" class="star" style="animation-duration:3.75s;animation-delay:0.23s"/>
+<rect x="661" y="42" width="2" height="2" fill="#B388FF" fill-opacity="0.56" class="star" style="animation-duration:4.61s;animation-delay:1.97s"/>
+<rect x="861" y="49" width="2" height="2" fill="#FFFFFF" fill-opacity="0.69" class="star" style="animation-duration:4.9s;animation-delay:4.05s"/>
+    <rect x="35.4" y="93" width="6" height="19" fill="#5DE4FF" fill-opacity="0.55" class="bar" style="transform-origin:38.4px 112px;animation-duration:2.6s;animation-delay:1.7s"/>
+<rect x="52.2" y="97" width="6" height="15" fill="#60E1FF" fill-opacity="0.55" class="bar" style="transform-origin:55.2px 112px;animation-duration:2.0s;animation-delay:1.6s"/>
+<rect x="69.0" y="91" width="6" height="21" fill="#63DDFF" fill-opacity="0.55" class="bar" style="transform-origin:72.0px 112px;animation-duration:3.6s;animation-delay:1.2s"/>
+<rect x="85.8" y="90" width="6" height="22" fill="#66DAFF" fill-opacity="0.55" class="bar" style="transform-origin:88.8px 112px;animation-duration:2.7s;animation-delay:0.7s"/>
+<rect x="102.5" y="92" width="6" height="20" fill="#6AD7FF" fill-opacity="0.55" class="bar" style="transform-origin:105.5px 112px;animation-duration:3.3s;animation-delay:1.3s"/>
+<rect x="119.3" y="95" width="6" height="17" fill="#6DD3FF" fill-opacity="0.55" class="bar" style="transform-origin:122.3px 112px;animation-duration:2.2s;animation-delay:1.8s"/>
+<rect x="136.1" y="106" width="6" height="6" fill="#70D0FF" fill-opacity="0.55" class="bar" style="transform-origin:139.1px 112px;animation-duration:3.0s;animation-delay:0.3s"/>
+<rect x="152.9" y="91" width="6" height="21" fill="#73CDFF" fill-opacity="0.55" class="bar" style="transform-origin:155.9px 112px;animation-duration:2.1s;animation-delay:0.5s"/>
+<rect x="169.7" y="104" width="6" height="8" fill="#76C9FF" fill-opacity="0.55" class="bar" style="transform-origin:172.7px 112px;animation-duration:3.1s;animation-delay:1.1s"/>
+<rect x="186.5" y="91" width="6" height="21" fill="#79C6FF" fill-opacity="0.55" class="bar" style="transform-origin:189.5px 112px;animation-duration:2.8s;animation-delay:0.6s"/>
+<rect x="203.2" y="90" width="6" height="22" fill="#7CC3FF" fill-opacity="0.55" class="bar" style="transform-origin:206.2px 112px;animation-duration:1.9s;animation-delay:1.5s"/>
+<rect x="220.0" y="103" width="6" height="9" fill="#7FBFFF" fill-opacity="0.55" class="bar" style="transform-origin:223.0px 112px;animation-duration:3.1s;animation-delay:1.4s"/>
+<rect x="236.8" y="104" width="6" height="8" fill="#83BCFF" fill-opacity="0.55" class="bar" style="transform-origin:239.8px 112px;animation-duration:2.5s;animation-delay:1.1s"/>
+<rect x="253.6" y="106" width="6" height="6" fill="#86B9FF" fill-opacity="0.55" class="bar" style="transform-origin:256.6px 112px;animation-duration:1.8s;animation-delay:0.9s"/>
+<rect x="270.4" y="93" width="6" height="19" fill="#89B5FF" fill-opacity="0.55" class="bar" style="transform-origin:273.4px 112px;animation-duration:2.9s;animation-delay:0.1s"/>
+<rect x="287.2" y="97" width="6" height="15" fill="#8CB2FF" fill-opacity="0.55" class="bar" style="transform-origin:290.2px 112px;animation-duration:3.4s;animation-delay:1.9s"/>
+<rect x="304.0" y="103" width="6" height="9" fill="#8FAEFF" fill-opacity="0.55" class="bar" style="transform-origin:307.0px 112px;animation-duration:3.3s;animation-delay:1.3s"/>
+<rect x="320.8" y="97" width="6" height="15" fill="#92ABFF" fill-opacity="0.55" class="bar" style="transform-origin:323.8px 112px;animation-duration:2.7s;animation-delay:0.4s"/>
+<rect x="337.5" y="105" width="6" height="7" fill="#95A8FF" fill-opacity="0.55" class="bar" style="transform-origin:340.5px 112px;animation-duration:2.5s;animation-delay:1.2s"/>
+<rect x="354.3" y="92" width="6" height="20" fill="#98A4FF" fill-opacity="0.55" class="bar" style="transform-origin:357.3px 112px;animation-duration:2.1s;animation-delay:1.6s"/>
+<rect x="371.1" y="101" width="6" height="11" fill="#9CA1FF" fill-opacity="0.55" class="bar" style="transform-origin:374.1px 112px;animation-duration:2.1s;animation-delay:0.3s"/>
+<rect x="387.9" y="106" width="6" height="6" fill="#9F9EFF" fill-opacity="0.55" class="bar" style="transform-origin:390.9px 112px;animation-duration:2.6s;animation-delay:1.0s"/>
+<rect x="404.7" y="104" width="6" height="8" fill="#A29AFF" fill-opacity="0.55" class="bar" style="transform-origin:407.7px 112px;animation-duration:2.9s;animation-delay:1.3s"/>
+<rect x="421.5" y="94" width="6" height="18" fill="#A597FF" fill-opacity="0.55" class="bar" style="transform-origin:424.5px 112px;animation-duration:3.6s;animation-delay:1.3s"/>
+<rect x="438.2" y="96" width="6" height="16" fill="#A894FF" fill-opacity="0.55" class="bar" style="transform-origin:441.2px 112px;animation-duration:3.3s;animation-delay:1.4s"/>
+<rect x="455.0" y="95" width="6" height="17" fill="#AB90FF" fill-opacity="0.55" class="bar" style="transform-origin:458.0px 112px;animation-duration:2.3s;animation-delay:1.8s"/>
+<rect x="471.8" y="101" width="6" height="11" fill="#AE8DFF" fill-opacity="0.55" class="bar" style="transform-origin:474.8px 112px;animation-duration:3.4s;animation-delay:0.7s"/>
+<rect x="488.6" y="93" width="6" height="19" fill="#B18AFF" fill-opacity="0.55" class="bar" style="transform-origin:491.6px 112px;animation-duration:3.3s;animation-delay:1.5s"/>
+<rect x="505.4" y="104" width="6" height="8" fill="#B488FE" fill-opacity="0.55" class="bar" style="transform-origin:508.4px 112px;animation-duration:3.1s;animation-delay:0.3s"/>
+<rect x="522.2" y="99" width="6" height="13" fill="#B787FC" fill-opacity="0.55" class="bar" style="transform-origin:525.2px 112px;animation-duration:3.2s;animation-delay:1.4s"/>
+<rect x="539.0" y="97" width="6" height="15" fill="#BA87FA" fill-opacity="0.55" class="bar" style="transform-origin:542.0px 112px;animation-duration:3.5s;animation-delay:0.4s"/>
+<rect x="555.7" y="90" width="6" height="22" fill="#BD86F8" fill-opacity="0.55" class="bar" style="transform-origin:558.7px 112px;animation-duration:3.5s;animation-delay:0.2s"/>
+<rect x="572.5" y="105" width="6" height="7" fill="#BF86F6" fill-opacity="0.55" class="bar" style="transform-origin:575.5px 112px;animation-duration:2.7s;animation-delay:0.8s"/>
+<rect x="589.3" y="95" width="6" height="17" fill="#C285F3" fill-opacity="0.55" class="bar" style="transform-origin:592.3px 112px;animation-duration:2.5s;animation-delay:1.1s"/>
+<rect x="606.1" y="106" width="6" height="6" fill="#C585F1" fill-opacity="0.55" class="bar" style="transform-origin:609.1px 112px;animation-duration:2.0s;animation-delay:0.1s"/>
+<rect x="622.9" y="100" width="6" height="12" fill="#C884EF" fill-opacity="0.55" class="bar" style="transform-origin:625.9px 112px;animation-duration:2.3s;animation-delay:2.0s"/>
+<rect x="639.7" y="90" width="6" height="22" fill="#CA84ED" fill-opacity="0.55" class="bar" style="transform-origin:642.7px 112px;animation-duration:2.8s;animation-delay:1.7s"/>
+<rect x="656.5" y="97" width="6" height="15" fill="#CD84EB" fill-opacity="0.55" class="bar" style="transform-origin:659.5px 112px;animation-duration:2.2s;animation-delay:1.3s"/>
+<rect x="673.2" y="95" width="6" height="17" fill="#D083E9" fill-opacity="0.55" class="bar" style="transform-origin:676.2px 112px;animation-duration:3.1s;animation-delay:1.9s"/>
+<rect x="690.0" y="97" width="6" height="15" fill="#D383E7" fill-opacity="0.55" class="bar" style="transform-origin:693.0px 112px;animation-duration:3.0s;animation-delay:1.2s"/>
+<rect x="706.8" y="94" width="6" height="18" fill="#D682E5" fill-opacity="0.55" class="bar" style="transform-origin:709.8px 112px;animation-duration:3.1s;animation-delay:0.3s"/>
+<rect x="723.6" y="92" width="6" height="20" fill="#D882E3" fill-opacity="0.55" class="bar" style="transform-origin:726.6px 112px;animation-duration:2.5s;animation-delay:0.6s"/>
+<rect x="740.4" y="99" width="6" height="13" fill="#DB81E0" fill-opacity="0.55" class="bar" style="transform-origin:743.4px 112px;animation-duration:3.1s;animation-delay:0.7s"/>
+<rect x="757.2" y="92" width="6" height="20" fill="#DE81DE" fill-opacity="0.55" class="bar" style="transform-origin:760.2px 112px;animation-duration:2.9s;animation-delay:1.3s"/>
+<rect x="774.0" y="106" width="6" height="6" fill="#E180DC" fill-opacity="0.55" class="bar" style="transform-origin:777.0px 112px;animation-duration:2.1s;animation-delay:0.0s"/>
+<rect x="790.7" y="93" width="6" height="19" fill="#E380DA" fill-opacity="0.55" class="bar" style="transform-origin:793.7px 112px;animation-duration:2.4s;animation-delay:1.3s"/>
+<rect x="807.5" y="103" width="6" height="9" fill="#E67FD8" fill-opacity="0.55" class="bar" style="transform-origin:810.5px 112px;animation-duration:1.8s;animation-delay:1.8s"/>
+<rect x="824.3" y="106" width="6" height="6" fill="#E97FD6" fill-opacity="0.55" class="bar" style="transform-origin:827.3px 112px;animation-duration:2.1s;animation-delay:1.3s"/>
+<rect x="841.1" y="93" width="6" height="19" fill="#EC7ED4" fill-opacity="0.55" class="bar" style="transform-origin:844.1px 112px;animation-duration:2.4s;animation-delay:2.0s"/>
+<rect x="857.9" y="104" width="6" height="8" fill="#EE7ED2" fill-opacity="0.55" class="bar" style="transform-origin:860.9px 112px;animation-duration:3.5s;animation-delay:1.4s"/>
+<rect x="874.7" y="97" width="6" height="15" fill="#F17DD0" fill-opacity="0.55" class="bar" style="transform-origin:877.7px 112px;animation-duration:3.0s;animation-delay:1.4s"/>
+<rect x="891.5" y="92" width="6" height="20" fill="#F47DCD" fill-opacity="0.55" class="bar" style="transform-origin:894.5px 112px;animation-duration:2.2s;animation-delay:0.3s"/>
+<rect x="908.2" y="103" width="6" height="9" fill="#F77CCB" fill-opacity="0.55" class="bar" style="transform-origin:911.2px 112px;animation-duration:2.1s;animation-delay:2.0s"/>
+<rect x="925.0" y="98" width="6" height="14" fill="#F97CC9" fill-opacity="0.55" class="bar" style="transform-origin:928.0px 112px;animation-duration:3.2s;animation-delay:0.8s"/>
+<rect x="941.8" y="98" width="6" height="14" fill="#FC7BC7" fill-opacity="0.55" class="bar" style="transform-origin:944.8px 112px;animation-duration:2.1s;animation-delay:1.7s"/>
+<rect x="958.6" y="104" width="6" height="8" fill="#FF7BC5" fill-opacity="0.55" class="bar" style="transform-origin:961.6px 112px;animation-duration:3.5s;animation-delay:2.0s"/>
+    <g font-family="'Cascadia Code','Fira Code',Consolas,'Courier New',monospace" text-anchor="middle">
+      <text x="500" y="46" font-size="20" font-weight="700" fill="#EAEAFF" letter-spacing="3">THANKS FOR VISITING</text>
+      <text x="500" y="72" font-size="12" fill="#8A8FB0" letter-spacing="1">夢を追いかける · model ideas, build them</text>
+    </g>
+    <g transform="translate(298,34) scale(0.85)"><g class="heart" style="animation-delay:0.0s"><rect x="0" y="0" width="4" height="4" fill="#FF7BC5"/><rect x="8" y="0" width="4" height="4" fill="#FF7BC5"/><rect x="0" y="4" width="4" height="4" fill="#FF7BC5"/><rect x="4" y="4" width="4" height="4" fill="#FF7BC5"/><rect x="8" y="4" width="4" height="4" fill="#FF7BC5"/><rect x="4" y="8" width="4" height="4" fill="#FF7BC5"/></g></g>
+<g transform="translate(714,34) scale(0.85)"><g class="heart" style="animation-delay:1.1s"><rect x="0" y="0" width="4" height="4" fill="#FFB8E2"/><rect x="8" y="0" width="4" height="4" fill="#FFB8E2"/><rect x="0" y="4" width="4" height="4" fill="#FFB8E2"/><rect x="4" y="4" width="4" height="4" fill="#FFB8E2"/><rect x="8" y="4" width="4" height="4" fill="#FFB8E2"/><rect x="4" y="8" width="4" height="4" fill="#FFB8E2"/></g></g>
+  </g>
+  <rect x="1" y="1" width="998" height="118" rx="7" fill="none" stroke="#2A2F55" stroke-width="2"/>
+</svg>

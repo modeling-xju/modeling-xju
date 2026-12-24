@@ -1,0 +1,32 @@
+name: "🐍 Generate contribution snake"
+
+on:
+  schedule:
+    # 每天 UTC 03:17 = 北京时间 11:17，可自行修改
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  snake:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Generate snake SVGs
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          # 想换颜色：color_snake=蛇的颜色；color_dots 必须正好 5 个颜色（贡献从少到多）
+          outputs: |
+            dist/snake.svg?palette=github-light&color_snake=#FF4FA3
+            dist/snake-dark.svg?palette=github-dark&color_snake=#FF7BC5&color_dots=#1A1F38,#2A2F55,#5A4FCF,#B388FF,#FF7BC5
+
+      - name: Publish to output branch
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
