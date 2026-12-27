@@ -65,6 +65,10 @@
   100% { transform: translate(260px,90px); opacity: 0; } }
 .cursor { animation: cursorBlink 1.1s steps(1) infinite; }
 @keyframes cursorBlink { 0%,49% { opacity: 1; } 50%,100% { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) {
+  .star, .moonGlow, .win, .eyes, .tail, .plant, .petal, .heart, .cloud, .shoot, .cursor { animation: none !important; }
+  .petal, .shoot { opacity: 0; }
+}
 </style>
   </defs>
   <g clip-path="url(#frame)">
@@ -569,7 +573,7 @@
   <g font-family="'Cascadia Code','Fira Code',Consolas,'Courier New',monospace">
     <text x="64" y="88" font-size="14" fill="#8F96C9" letter-spacing="1">// welcome to my pixel corner</text>
     <text x="64" y="138" font-size="38" font-weight="700" fill="url(#titleGrad)" letter-spacing="1.2" filter="url(#titleGlow)">Hi, I'm MODELING-XJU</text>
-    <text x="64" y="174" font-size="16" fill="#D7D9FF" letter-spacing="0.5">XJU  ·  Modeling  ·  Code  ·  AI</text>
+    <text x="64" y="174" font-size="16" fill="#D7D9FF" letter-spacing="0.5">XJU  ·  Modeling  ·  Code  ·  Design</text>
     <text x="64" y="212" font-size="15" fill="#5DE4FF" letter-spacing="0.5">&gt; git commit -m "model ideas, build them"<tspan class="cursor">▌</tspan></text>
   </g>
   </g>

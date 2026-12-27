@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170" height="40" viewBox="0 0 170 40" role="img" aria-label="Repositories">
+  <title>Repositories</title>
+  <rect x="1" y="1" width="168" height="38" rx="9" fill="#11162F" stroke="#5DE4FF" stroke-opacity="0.55" stroke-width="1.5"/>
+  <rect x="12" y="18" width="4" height="4" fill="#5DE4FF"/>
+  <rect x="154" y="18" width="4" height="4" fill="#5DE4FF" fill-opacity="0.6"/>
+  <text x="85" y="25.5" text-anchor="middle" font-family="'Cascadia Code','Fira Code',Consolas,'Courier New',monospace" font-size="13" font-weight="700" letter-spacing="2" fill="#7FE7FF">REPOSITORIES</text>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="126" height="40" viewBox="0 0 126 40" role="img" aria-label="SAMCode">
+  <title>SAMCode</title>
+  <rect x="1" y="1" width="124" height="38" rx="9" fill="#11162F" stroke="#B388FF" stroke-opacity="0.6" stroke-width="1.5"/>
+  <rect x="12" y="18" width="4" height="4" fill="#B388FF"/>
+  <rect x="110" y="18" width="4" height="4" fill="#B388FF" fill-opacity="0.6"/>
+  <text x="63" y="25.5" text-anchor="middle" font-family="'Cascadia Code','Fira Code',Consolas,'Courier New',monospace" font-size="13" font-weight="700" letter-spacing="2" fill="#C9B2FF">SAMCODE</text>
+</svg>

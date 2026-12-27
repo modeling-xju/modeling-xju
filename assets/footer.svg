@@ -12,6 +12,9 @@
       @keyframes heartFloat { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-7px); } }
       .bar { animation: wave 2.8s ease-in-out infinite; }
       @keyframes wave { 0%,100% { transform: scaleY(0.55); } 50% { transform: scaleY(1); } }
+      @media (prefers-reduced-motion: reduce) {
+        .star, .heart, .bar { animation: none !important; }
+      }
     </style>
   </defs>
   <g clip-path="url(#footFrame)">
